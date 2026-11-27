@@ -1,5 +1,0 @@
-# Netlify settings. No build step: the site in /public is published as-is,
-# and the functions in /netlify/functions are bundled automatically.
-[build]
-  publish = "public"
-  functions = "netlify/functions"
