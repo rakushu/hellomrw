@@ -1,0 +1,9 @@
+{
+  "name": "hellomrw",
+  "private": true,
+  "type": "module",
+  "description": "hellomrw.com on Netlify: static site + Instagram feed function",
+  "dependencies": {
+    "@netlify/blobs": "11.1.8"
+  }
+}

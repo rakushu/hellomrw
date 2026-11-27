@@ -1,0 +1,6 @@
+# Netlify redirects: https://docs.netlify.com/manage/routing/redirects/overview/
+/book        https://www.reservas-mrw.com          302
+/properties  https://book.hellomrw.com/listings    302
+/propiedades https://book.hellomrw.com/listings    302
+/owa         https://owawellness.com/              302
+/smart       https://smartbymrw.com/               302
